@@ -39,6 +39,11 @@ The Remediation service was removed on April 22, 2024.
 ====
 
 // end local content
+## 23 November 2026 
+
+include::_include/data-services-backup-recovery.adoc[]
+include::_whatsnew/2026-11-23_data-services-backup-recovery.adoc[leveloffset=+1]
+
 ## 18 November 2026 
 
 include::_include/storage-management-cloud-volumes-ontap.adoc[]
