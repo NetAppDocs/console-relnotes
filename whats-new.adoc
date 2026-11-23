@@ -173,10 +173,3 @@ include::_whatsnew/2026-09-01_storage-management-storagegrid.adoc[leveloffset=+1
 include::_include/data-services-disaster-recovery.adoc[]
 include::_whatsnew/2026-08-31_data-services-disaster-recovery.adoc[leveloffset=+1]
 
-## 25 August 2026 
-
-include::_include/data-services-ransomware-resilience.adoc[]
-include::_whatsnew/2026-08-25_data-services-ransomware-resilience.adoc[leveloffset=+1]
-include::_include/storage-management-cloud-volumes-ontap.adoc[]
-include::_whatsnew/2026-08-25_storage-management-cloud-volumes-ontap.adoc[leveloffset=+1]
-
