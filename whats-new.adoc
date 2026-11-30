@@ -178,13 +178,3 @@ include::_whatsnew/2026-09-14_active-iq.adoc[leveloffset=+1]
 include::_include/storage-management-cloud-volumes-ontap.adoc[]
 include::_whatsnew/2026-09-02_storage-management-cloud-volumes-ontap.adoc[leveloffset=+1]
 
-## 01 September 2026 
-
-include::_include/storage-management-storagegrid.adoc[]
-include::_whatsnew/2026-09-01_storage-management-storagegrid.adoc[leveloffset=+1]
-
-## 31 August 2026 
-
-include::_include/data-services-disaster-recovery.adoc[]
-include::_whatsnew/2026-08-31_data-services-disaster-recovery.adoc[leveloffset=+1]
-
