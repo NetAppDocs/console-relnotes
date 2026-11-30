@@ -39,6 +39,11 @@ The Remediation service was removed on April 22, 2024.
 ====
 
 // end local content
+## 27 November 2026 
+
+include::_include/data-services-workloads.adoc[]
+include::_whatsnew/2026-11-27_data-services-workloads.adoc[leveloffset=+1]
+
 ## 26 November 2026 
 
 include::_include/data-services-workloads.adoc[]
