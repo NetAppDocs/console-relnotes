@@ -39,6 +39,11 @@ The Remediation service was removed on April 22, 2024.
 ====
 
 // end local content
+## 30 November 2026 
+
+include::_include/storage-management-cloud-volumes-ontap.adoc[]
+include::_whatsnew/2026-11-30_storage-management-cloud-volumes-ontap.adoc[leveloffset=+1]
+
 ## 27 November 2026 
 
 include::_include/data-services-workloads.adoc[]
