@@ -51,44 +51,33 @@ The following enhancements are available for OCI NetApp Storage Service.
 
 You can now create a storage VM for an OCI NSS storage pool from its resource page in Workload Factory, and add, edit, and remove storage pool tags from the Inventory to help you categorize your resources. You can also manually increase the SSD storage capacity of a storage pool when usage exceeds your threshold, or reduce it to save money when you no longer need the capacity. To avoid monitoring inodes manually, you can let Workload Factory manage them automatically.
 
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-storage-vm.html[Learn how to create a storage VM]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-system-settings.html[Learn how to manage storage pool tags]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html[Learn how to manage storage pool capacity and inodes]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-storage-vm.html[Create a storage VM]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-system-settings.html[Manage storage pool tags]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html[Manage storage pool capacity and inodes]
 
 ==== Create, view, and delete OCI NSS volumes
 
 You can now create and delete OCI NSS volumes and view volume details from the Volumes explorer in Workload Factory.
 
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-volume.html[Learn how to create a volume]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/view-volume-details.html[Learn how to view volume details]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/delete-volume.html[Learn how to delete a volume]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-volume.html[Create a volume]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/view-volume-details.html[View volume details]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/delete-volume.html[Delete a volume]
 
 ==== Manage OCI NSS volume access, settings, and capacity
 
-You can now manage the following settings for OCI NSS volumes from the Volumes explorer in Workload Factory. 
+You can now manage the following settings for OCI NSS volumes from Volumes Explorer in Workload Factory. 
 
-* *Volume settings*: change the workload, manage mount points (junction paths), edit volume tags, and turn storage efficiency on or off.
-* *Volume capacity*: increase or decrease the provisioned size of a volume, or turn on volume autogrow to expand the volume automatically up to a maximum size.
-* *Tiering policy*: change the tiering policy that moves data between the SSD storage tier and the capacity pool storage tier.
-* *View the mount command*: get the mount point for a volume to mount the volume as a CIFS share or on an NFS client.
-* *NFS export policy*: control which NFS clients can access a volume and what access they have.
-* *SMB/CIFS shares*: create, change, and delete SMB/CIFS shares, and control which users and groups can access them.
-
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-volume-settings.html[Learn how to manage volume settings]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-volume-capacity.html[Learn how to manage volume capacity]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/change-tiering-policy.html[Learn how to change the tiering policy]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/access-data.html[Learn how to view the mount command]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-nfs-export-policy.html[Learn how to manage the NFS export policy]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-cifs-share.html[Learn how to manage SMB/CIFS shares]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-volume-settings.html[Volume settings]: change the workload, manage mount points (junction paths), edit volume tags, and turn storage efficiency on or off.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-volume-capacity.html[Volume capacity]: increase or decrease the provisioned size of a volume, or turn on volume autogrow to expand the volume automatically up to a maximum size.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/change-tiering-policy.html[Tiering policy]: change the tiering policy that moves data between the SSD storage tier and the capacity pool storage tier.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/access-data.html[View the mount command]: get the mount point for a volume to mount the volume as a CIFS share or on an NFS client.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-nfs-export-policy.html[NFS export policy]: control which NFS clients can access a volume and what access they have.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-cifs-share.html[SMB/CIFS shares]: create, change, and delete SMB/CIFS shares, and control which users and groups can access them.
 
 ==== Data protection enhancements
 
 You can now protect your OCI NSS volumes by assigning a snapshot policy or cloning a volume in Workload Factory. 
 
-* *Snapshot policy*: assign a snapshot policy to a volume, or remove it.
-* *Volume cloning*: clone a volume to make a read/write copy of it for testing, without giving users access to production data.
-* *Clone splitting*: split a cloned volume from its parent volume when you want the clone to become an independent volume.
-
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-snapshot-policy.html[Learn how to assign a snapshot policy]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/clone-volume.html[Learn how to clone a volume]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/split-cloned-volume.html[Learn how to split a cloned volume]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-snapshot-policy.html[Snapshot policy]: assign a snapshot policy to a volume, or remove it.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/clone-volume.html[Volume cloning]: clone a volume to make a read/write copy of it for testing, without giving users access to production data.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/split-cloned-volume.html[Clone splitting]: split a cloned volume from its parent volume when you want the clone to become an independent volume.
