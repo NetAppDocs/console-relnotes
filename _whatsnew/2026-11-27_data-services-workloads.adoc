@@ -31,7 +31,7 @@ link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configura
 
 === Google Cloud NetApp Volumes enhancements
 
-These improvements support creating volumes.
+Workload Factory now includes the following enhancements to support creating volumes.
 
 ==== Create a volume on a Flex Unified storage pool
 
